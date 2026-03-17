@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-autotags",
+  "name": "Auto Tags",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Automatically tag notes using LLM-based semantic matching from predefined tag list",
+  "author": "AutoTags",
+  "authorUrl": "https://github.com/obsidian-autotags",
+  "isDesktopOnly": false
+}
